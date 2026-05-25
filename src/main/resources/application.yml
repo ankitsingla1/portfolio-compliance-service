@@ -1,0 +1,10 @@
+server:
+  port: 8080
+
+compliance:
+  rules:
+    max-security-weight: 40
+    max-holdings: 10
+    restricted-securities:
+      - XYZ
+      - ABC
